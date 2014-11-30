@@ -8,6 +8,9 @@ The white ISP connector closest to the red LED is not the standard one as I want
 Main menu:
 ![Main menu](wiki/images/newmainmenu.jpg)
 
+Edit Custom profile mode:
+![Bake mode/manual UI](wiki/images/editprofile.jpg)
+
 Bake/manual setpoint mode:
 ![Bake mode/manual UI](wiki/images/bakemode.jpg)
 
