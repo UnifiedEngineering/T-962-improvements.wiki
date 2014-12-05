@@ -24,3 +24,13 @@ View of PCB:
 View of wiring harness:
 Connection to thermocouple wires is under black shrink tubing.
 ![Variant A Cabling](http://i36.photobucket.com/albums/e2/waldo3000/cables_zps4616d708.jpg)
+
+Addition of DS18B20 sensor to wiring harness.
+Sensor must be near the "cold junction" where the thermocouple wires connect to copper wires.  Here the sensor is placed under tape wrapped around the junction on the thermocouple wiring.
+![Location of temperature sensor](http://i36.photobucket.com/albums/e2/waldo3000/sensor_zps43a10662.jpg)
+
+Temperature sensor wiring to PCB.
+Add 4K7 resistor and wires to pads as shown.
+Red wire: 1-wire signal.  Black wire: ground.
+Note: This is only for Variant A.  Units with terminal block should use directions [here](https://github.com/UnifiedEngineering/T-962-improvements/wiki).
+![Temp sensor wiring](http://i36.photobucket.com/albums/e2/waldo3000/sensorwiring_zps9b1405e7.jpg)
