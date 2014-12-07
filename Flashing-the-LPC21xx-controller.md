@@ -1,11 +1,17 @@
 
-Flash utility for Windows that is known to be working with the LPC2134/01:
+Flash utility:
+http://www.flashmagictool.com
+
+Settings to be able to communicate with the board:
+![Flash Magic Utility screenshot](images/flashmagic.png)
+
+An older flash utility for Windows that is known to be working with the LPC2134/01:
 http://www.lpctools.com/downloads/LPC2000%20Flash%20ISP%20Utility%20v2.2.3.zip
 
 Settings to be able to communicate with the board:
 ![LPC Flash Utility screenshot](images/lpcflash.png)
 
-Note that the XTAL frequency has to be entered for a successful connection to be made, and it's specified in kHz. I certainly hope that all ovens have been built with the same frequency XTAL (11.0592MHz which will be entered as 11059kHz in the programming utility).
+Note that the XTAL frequency has to be entered for a successful connection to be made. I certainly hope that all ovens have been built with the same frequency XTAL (11.0592MHz which will be entered as 11059 (kHz) in the LPC Flash utility and 11.0592 (MHz) in Flash Magic).
 
 Also the baudrates choices are fairly limited and depend on the chosen XTAL frequency. 57600 is the fastest one that will work with the 11059kHz setting.
 
