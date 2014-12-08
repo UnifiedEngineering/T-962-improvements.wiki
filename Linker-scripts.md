@@ -1,5 +1,6 @@
 T-962-Controller_Release_lib.ld:
-`/*
+```
+/*
  * GENERATED FILE - DO NOT EDIT
  * (c) Code Red Technologies Ltd, 2008-13
  * (c) NXP Semiconductors 2013-2014
@@ -15,10 +16,11 @@ T-962-Controller_Release_lib.ld:
  libm.a
  libcr_newlib_nohost.a
  )
-`
+```
 
 T-962-Controller_Release_mem.ld:
-`/*
+```
+/*
  * GENERATED FILE - DO NOT EDIT
  * (c) Code Red Technologies Ltd, 2008-2014
  * (c) NXP Semiconductors 2013-2014
@@ -38,10 +40,11 @@ MEMORY
   /* Define a symbol for the top of each memory region */
   __top_MFlash128 = 0x0 + 0x20000;
   __top_Ram16 = 0x40000000 + 0x4000;
-`
+```
 
 T-962-Controller_Release.ld:
-`/*
+```
+/*
  * GENERATED FILE - DO NOT EDIT
  * (c) Code Red Technologies Ltd, 2008-13
  * (c) NXP Semiconductors 2013-2014
@@ -169,4 +172,4 @@ SECTIONS
     PROVIDE(_pvHeapStart = DEFINED(__user_heap_base) ? __user_heap_base : .);
     PROVIDE(_vStackTop = DEFINED(__user_stack_top) ? __user_stack_top : __top_Ram16 - 0);
 }
-`
+```
