@@ -1,3 +1,3 @@
-Prebuilt firmware:
+Prebuilt firmware now available from the Releases page:
 
-<a href="https://github.com/UnifiedEngineering/T-962-improvements/wiki/prebuilt/T-962-Controller-beta-2014-11-29.hex">T-962-Controller-beta-2014-11-29.hex</a>
+https://github.com/UnifiedEngineering/T-962-improvements/releases
