@@ -7,17 +7,25 @@ Image of the modification of the internal controller board to be able to do cold
 
 The white ISP connector closest to the red LED is not the standard one as I wanted a sixth pin (to the far right) that is hooked up to 3.3V so I have a target voltage reference for my UART interface. Never a good thing to drive UARTs on SoCs if the SoC itself is not powered.
 
-Main menu:
-![Main menu](wiki/images/newmainmenu.jpg)
+Screenshots from v0.2.1:
 
-Edit Custom profile mode:
-![Bake mode/manual UI](wiki/images/editprofile.jpg)
+Main menu:
+![Main menu](wiki/images/v0.2.1-mainmenu.jpg)
+
+Setup menu:
+![Setup menu UI](wiki/images/v0.2.1-setupmenu.jpg)
 
 Bake/manual setpoint mode:
-![Bake mode/manual UI](wiki/images/bakemode.jpg)
+![Bake mode/manual UI](wiki/images/v0.2.1-bakemode.jpg)
 
 Select profile UI:
-![Select profile UI](wiki/images/selectprofile.jpg)
+![Select profile UI](wiki/images/v0.2.1-selectprofile.jpg)
 
-Reflow UI after having completed a reflow cycle:
-![Initial reflow run with basic UI](wiki/images/first-reflow.jpg)
+Edit Custom profile mode:
+![Edit Custom profile UI](wiki/images/v0.2.1-editprofile.jpg)
+
+Reflow UI running low-temp lead-free profile:
+![Reflow UI running low-temp lead-free profile](wiki/images/v0.2.1-low-temp-reflow.jpg)
+
+Reflow UI running standard lead-free profile:
+![Reflow UI running standard lead-free profile](wiki/images/v0.2.1-lf-reflow.jpg)
