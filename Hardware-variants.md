@@ -1,5 +1,5 @@
 #Tested configurations:
-T-962 with an LPC2134/01 MCU - OK
+T-962 and T-962A with an LPC2134/01 MCU - OK
 
 #Reported configurations in the field:
 T-962 and T-962A ovens and LPC2144 and LPC2148 MCUs
