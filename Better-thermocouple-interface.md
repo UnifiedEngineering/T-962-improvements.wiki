@@ -22,4 +22,4 @@ It’s not the MAX31855K I’m using but the MAX31850K (4 of them). I figured I 
 
 If someone really wants to use the MAX31855K chips you will need four pins or three pins + some logic if you want to run two of them as they need their own separate chip select. It IS possible to get to four pins on the board if you don’t use the analog inputs but it’s a lot more work to do than utilizing the 850’s.
 
-Update: Here's a neat way of hooking up MAX31855's to the controller with a lot fewer pins. I'm planning to bring this support in shortly as a run-time detectable feature just as the above-mentioned 1-Wire multi-channel interface already is: http://theembeddedworkshop.wordpress.com/my-projects-2/arm-projects/improving-the-t-962-reflow-oven/
+Update: Here's a neat way of hooking up MAX31855's to the controller with a lot fewer pins: http://theembeddedworkshop.wordpress.com/my-projects-2/arm-projects/improving-the-t-962-reflow-oven/ Initial (untested) support is on the max31855-integration branch here: https://github.com/UnifiedEngineering/T-962-improvements/tree/max31855-integration
