@@ -10,6 +10,8 @@ AT24C02C EEPROM datasheet: http://www.atmel.com/Images/doc8700.pdf
 
 DS18B20 1-wire temperature sensor datasheet: http://datasheets.maximintegrated.com/en/ds/DS18B20.pdf
 
+DS1822 lower accuracy temp sensor datasheet: http://datasheets.maximintegrated.com/en/ds/DS1822.pdf
+
 MAX31850 1-wire TC interface datasheet: http://datasheets.maximintegrated.com/en/ds/MAX31850-MAX31851.pdf
 
 SC18IS602B I2C to SPI bridge datasheet: http://www.nxp.com/documents/data_sheet/SC18IS602B.pdf
