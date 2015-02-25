@@ -23,4 +23,4 @@ Example of this mod in picture above.
 
 Although this mod appears to be for a T-962A with the external SSR, it could also be applied to a T-962 (smaller version of the oven).  In the T-962, the heater control is done via a triac mounted on the PCB.  This triac is very marginally designed and gets fairly hot during operation.  Its heatsink is fairly small and there is no heatsink grease.  In addition, the optoisolator driving the triac only has about 20% of the worst-case drive needed to ensure the triac turns on properly.  
 
-Reducing the air flow over this triac would make the triac run even hotter, so beware of that if you do this mod on the T-962.
+Reducing the air flow over this triac would make the triac run even hotter, so beware of that if you do this mod on the T-962. If you install a more silent fan instead, you're looking for a 12V fan with max 40x40x20mm (or 40x40x15mm if you want to install the 4th screw.)
