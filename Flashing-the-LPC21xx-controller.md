@@ -42,7 +42,7 @@ It's normal behavior to see both green LEDs on the front panel turn on or flicke
 
 Firmware versions after 0.2.1 include the following alternate bootload enter sequence, which keeps the fan and heater off during the bootloading process, along with an easier method of entering the bootloader if you don't have USB-Serial that can control n_ISP / n_RESET.
 
-1. Turn oven off
+1. Turn oven off (and wait a few seconds)
 2. Hold F1 button down
 3. Turn oven on
 4. The display should be blank, you can release the F1 button now as it's in bootload mode.
