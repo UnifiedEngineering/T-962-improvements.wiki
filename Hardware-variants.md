@@ -35,3 +35,30 @@ Red wire: 1-wire signal.  Black wire: ground.
 
 Note: This is only for Variant A.  Units with terminal block should use directions [here](https://github.com/UnifiedEngineering/T-962-improvements/wiki).
 ![Temp sensor wiring](http://i36.photobucket.com/albums/e2/waldo3000/sensorwiring_zps9b1405e7.jpg)
+
+
+---
+#Hardware Information - Model: T962, Date Code: T1503314
+<img width="263" alt="Serial Plate" src="https://cloud.githubusercontent.com/assets/5332651/8638589/1e1720e2-28b8-11e5-9155-09bb9b547f19.png">
+
+
+I'm not sure how to interpret the date code. Was it made in 2014 or 2015?
+
+This unit was bought from an eBay supplier in the UK.
+
+(The nominal UK mains supply is 230 V, 50 Hz).
+
+The processor is marked LPC2134.
+
+<img width="965" alt="Processor PCB" src="https://cloud.githubusercontent.com/assets/5332651/8638597/4beca870-28b8-11e5-9a72-2845701abd0e.png">
+
+# Findings
+
+The Cold Junction Compensation modification and new software work great on this hardware.
+
+## Safety
+As others have reported, a quick check with a multimeter showed that the metal case was not properly connected to the mains earth conductor. A modification was made to add an earth point on the main case and another on the lid.
+
+<img width="757" alt="Improved Earth Connection" src="https://cloud.githubusercontent.com/assets/5332651/8638603/7444ec1a-28b8-11e5-9936-9b3095160830.png">
+
+This appears to be a relatively dangerous bit of equipment to work on, especially because mains voltage is present on the processor PCB. We should be careful!
