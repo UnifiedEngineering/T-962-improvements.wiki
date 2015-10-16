@@ -33,7 +33,7 @@ ISP pinout from left to right if looking at the board so the ISP text can be rea
 6. Dump flash or Upload new hex file
 7. Change LPC2000 COM-port to a different port (doesn't matter which one), as otherwise the program will continue to hog the COM port and you can't hook up a terminal program to it.
 8. Pull `n_RESET` low briefly again to start the software again.
-9. If running this firmware you will have debug output on the same serial port as the programming happened on but at 2Mbps,n81.
+9. If running this firmware you will have debug output on the same serial port as the programming happened on but at 2Mbps,n81. (Edit. Debug output in the latest firmware appears to be 115200 N 8 1)
 
 It's normal behavior to see both green LEDs on the front panel turn on or flicker when in ISP mode. This is a result of floating pins driving the buffers that drives the optocouplers. This means that both heater and fan may very well run at 100% duty cycle during the few seconds it typically takes to flash the controller. You can fit weak pull-up resistors on both outputs (P0.8 and P0.9) to get rid of the problem, however once the new firmware is loaded you can use the alternate bootload sequence which avoids turning on the fan & heater (discussed next).
 
