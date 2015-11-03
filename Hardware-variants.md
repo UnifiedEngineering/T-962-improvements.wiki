@@ -39,8 +39,9 @@ Note: This is only for Variant A.  Units with terminal block should use directio
 
 ---
 #Hardware Information - Model: T962, Date Code: T1503314
-(The 'Eco-worthy' T-962 with the production date of February 2015 seems to be identical to this version.)
 <img width="263" alt="Serial Plate" src="https://cloud.githubusercontent.com/assets/5332651/8638589/1e1720e2-28b8-11e5-9155-09bb9b547f19.png">
+
+The 'Eco-worthy' T-962 with the production date of February 2015 seems to be identical to this version.
 
 I'm not sure how to interpret the date code. Was it made in 2014 or 2015?
 
