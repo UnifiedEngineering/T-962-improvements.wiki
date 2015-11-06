@@ -9,6 +9,7 @@ Component list for this board:
 * C[1,3,5,7] : 10nF X7R 0603 capacitors as recommended by Maxim for noise suppression on the TC wires
 * C[2,4,6,8] : 100nF X7R 0603 capacitors as recommended by Maxim to reduce supply-coupled noise
 * R1 : 4k7 0603 1-wire pullup resistor (if not already present on the controller board it can be mounted here)
+* P1 : Phoenix Contact 1725711 (or similar terminal block with 2.54mm pitch)
 
 The TC IF hooks up to the same pads where the cold-junction temperature sensor can be hooked up (plus the ground pad to the right. Note that this is actually properly powered, no parasite power. Pullup is still placed on the controller board and not on the add-on interface board as I already had one placed there. Also the cold-junction sensor is still present on my board, but not used when the external TC IF is detected:
 ![Thermocouple interface board](images/bettertcifhookup.jpg)
