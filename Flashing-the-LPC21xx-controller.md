@@ -13,7 +13,7 @@ Settings to be able to communicate with the board:
 
 Note that the XTAL frequency has to be entered for a successful connection to be made. I certainly hope that all ovens have been built with the same frequency XTAL (11.0592MHz which will be entered as 11059 (kHz) in the LPC Flash utility and 11.0592 (MHz) in Flash Magic).
 
-Also the baudrates choices are fairly limited and depend on the chosen XTAL frequency. 57600 is the fastest one that will work with the 11059kHz setting.
+Also the baudrates choices are fairly limited and depend on the chosen XTAL frequency. 57600 is the fastest one that will work with the 11059kHz setting. Using flashmagic I have had some problems getting the connection working at 57600 by changing the baud rate to 14400 it was finally recognised. Interestingly at 9600 it still didn't work.
 
 ISP pinout from left to right if looking at the board so the ISP text can be read:
 ![ISP header](images/ispheader.jpg)
