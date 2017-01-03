@@ -1,4 +1,6 @@
-Some of you reading this might be interested in a breakout board I have made which brings together the most useful changes into a single PCB with all the components in one place.
+Firstly a huge thank you to Unified Engineering for their work in creating the new firmware for this oven.
+
+Some of you reading this might be interested in a breakout board I (Robert Harrison) have made which brings together the most useful hardware changes into a single PCB with all the components in one place. This reduces the time taken to make the changes and to source all the components. It's cost me the best part of 
 
 This Controller Upgrade Board has the following features :-
 
@@ -7,7 +9,7 @@ This Controller Upgrade Board has the following features :-
 * A circuit to enable the temperature switching of the small fan in the top half of case so it only runs when the temperature reaches 50C
 * A circuit to power an internal fan to circulate the air within the oven (NOT REALLY NECESSARY UNLESS YOU HAVE VERY SENSITIVE COMPONENTS ON YOUR PCB).
 
-The board will not be ready to ship until Feb 2017.
+The board will not be ready to ship until Feb 2017 as it is still in beta testing.
 
 [Controller Upgrade Board](https://www.theicarusproject.co.uk/index.php?route=product/product&path=59&product_id=52)
 
