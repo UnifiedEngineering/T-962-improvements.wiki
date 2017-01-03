@@ -8,7 +8,7 @@ This Controller Upgrade Board has the following features :-
 
 * On board USB to UART to enable re-flashing of the firmware and real time monitoring of the re-flow process.
 * 4 x MAX31850 one wire thermocouple-to-digital converters with cold-junction compensation for K-type thermocouples. 
-* A circuit to enable the temperature switching of the small fan in the top half of case so it only runs when the temperature reaches 50C
+* A circuit to enable the temperature switching of the small fan in the top half of case so it only runs when the temperature exceeds 50C in the top part of the oven where the circuit boards are.
 * A circuit to power an internal fan to circulate the air within the oven (NOT REALLY NECESSARY UNLESS YOU HAVE VERY SENSITIVE COMPONENTS ON YOUR PCB).
 
 If this seems like gratuitous marketing then I apologise. I made this board because I needed one and I would imagine there is very little commercial success to be had from producing these boards other than to help other hobbyists.   
