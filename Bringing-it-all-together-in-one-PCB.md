@@ -1,6 +1,8 @@
 Firstly a huge thank you to Unified Engineering for their work in creating the new firmware for this oven.
 
-Some of you reading this might be interested in a breakout board I (Robert Harrison) have made which brings together the most useful hardware changes into a single PCB with all the components in one place. This reduces the time taken to make the changes and to source all the components. It's cost me the best part of 
+Some of you reading this might be interested in a breakout board I (Robert Harrison) have made which brings together the most useful hardware changes into a single PCB with all the components in one place. This reduces the time taken to make the changes and to source all the components. 
+
+It's cost me the best part of 1000 pounds to develop, mainly due to my poor electronic skills but I'm finally there save for some testing...
 
 This Controller Upgrade Board has the following features :-
 
