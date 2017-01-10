@@ -8,6 +8,8 @@ Settings to be able to communicate with the board:
 An older flash utility for Windows that is known to be working with the LPC2134/01:
 http://www.lpctools.com/downloads/LPC2000%20Flash%20ISP%20Utility%20v2.2.3.zip
 
+To flash, you need only TTL serial - a USB->serial with the correct voltage level (3.3V) should do the trick; an actual ISP tool for NXP LPC 2000 will do fine, but many other cheaper options should work fine.
+
 Settings to be able to communicate with the board:
 ![LPC Flash Utility screenshot](images/lpcflash.png)
 
@@ -26,6 +28,8 @@ ISP pinout from left to right if looking at the board so the ISP text can be rea
 4. `RXD0` (UART0 input to MCU, LVTTL 3.3V)
 5. `Ground` (this ground is floating with respect to earth ground in the mains connector and chassis)
 
+For flashing -- you can enter bootloader mode manually, and not require nISP or nRESET to be wired up to any ISP or serial tool. To flash over the serial, all you really need is RX, TX, and GND (possibly a voltage reference, see below.)
+
 ## Enter bootmode sequence manually
 1. Ground `n_ISP`
 2. Ground and release `n_RESET`
@@ -39,10 +43,12 @@ ISP pinout from left to right if looking at the board so the ISP text can be rea
 
 It's normal behavior to see both green LEDs on the front panel turn on or flicker when in ISP mode. This is a result of floating pins driving the buffers that drives the optocouplers. This means that both heater and fan may very well run at 100% duty cycle during the few seconds it typically takes to flash the controller. You can fit weak pull-up resistors on both outputs (P0.8 and P0.9) to get rid of the problem, however once the new firmware is loaded you can use the alternate bootload sequence which avoids turning on the fan & heater (discussed next).
 
+The minimum trigger to enter the hardware boot loader is nISP to be held low when reset goes to high (chip running.) An example is to jumper nISP to GND and then power on the oven - it will then be in bootloader mode.
+
 
 ## Enter bootmode sequence with button press
 
-Firmware versions after 0.2.1 include the following alternate bootload enter sequence, which keeps the fan and heater off during the bootloading process, along with an easier method of entering the bootloader if you don't have USB-Serial that can control n_ISP / n_RESET.
+Unified Engineering Firmware versions after 0.2.1 include the following alternate bootload enter sequence, which keeps the fan and heater off during the bootloading process, along with an easier method of entering the bootloader if you don't have USB-Serial that can control n_ISP / n_RESET. (The original firmware supplied in the oven does not support this feature.)
 
 1. Turn oven off (and wait a few seconds)
 2. Hold F1 button down
@@ -50,6 +56,18 @@ Firmware versions after 0.2.1 include the following alternate bootload enter seq
 4. The display should be blank, you can release the F1 button now as it's in bootload mode.
 5. Run bootloader software of your choice (see previous instructions)
 6. Turn oven off/on again to run new firmware
+
+## Verify in bootloader mode and debugging connection
+
+When the oven is freshly powered up and in bootloader mode, the oven screen should be either blank or garbage - not showing any graphic or sensible menu.
+
+If you have a terminal mode (such as Flash Magic, or minicom on linux, or any serial terminal on your wiring) the protocol for the bootloader is .... enter bootloader mode, then enter a "?" (no quotes) keystroke; the LPV cpu should respond with "Synchronized"; you then enter "Synchronized" back to handshake. Other commands are possible (see the LPC2134 datasheets for some discussion.) 
+
+If you put in ? and nothing happens - you are either not in bootloader mode, or the wiring is not correct, or the baud rate is not being managed by the LPC. If you are getting some garbage back on the terminal, your baud rate could be icorrect, or wiring.
+
+(Verify that RX and TX are not swapped; you could get sensible garbage back, and still have RX swapped!)
+
+If your serial needs a voltage ref for the TTL serial, you may need to add a 3.3V line from the oven pcb (none is exposed in the header unfortunately. At least one person tried using nRESET and nISP as voltage reference since they are normally held to 3.3V during operation, but without luck; in that case, manually soldering a wire to the resistor to the immediate right of the ISP header on the pcb provided a useful 3.3V reference point.)
 
 ## Flashing with linux.
 
