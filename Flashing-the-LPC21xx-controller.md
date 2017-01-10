@@ -69,9 +69,17 @@ If you put in ? and nothing happens - you are either not in bootloader mode, or 
 
 If your serial needs a voltage ref for the TTL serial, you may need to add a 3.3V line from the oven pcb (none is exposed in the header unfortunately. At least one person tried using nRESET and nISP as voltage reference since they are normally held to 3.3V during operation, but without luck; in that case, manually soldering a wire to the resistor to the immediate right of the ISP header on the pcb provided a useful 3.3V reference point.)
 
-## Flashing with linux.
+## Flashing with linux (or Windows-cygwin)
 
 Using this tool: http://sourceforge.net/projects/lpc21isp/, (after entering the bootloader) it's a matter of 
 ```
-./lpc21isp build/T-962-controller.hex /dev/ttyUSB0 57600 11059
+./lpc21isp -hex build/T-962-controller.hex /dev/ttyUSB0 57600 11059
 ```
+
+The lpc21isp tool has other options such as -termonly to enter a terminal.
+
+The tool is easily compiled under win32 using Visual Studio or linux/BSD using gcc. For cygwin builds the lpc21isp.h misidentifies target and doesn't #define stricmp to strcasecmp so will fail in the build; simply comment out the preceeding #ifdef and following #endif to force the two #defines to function and the build will succeed.
+
+lpc21isp will work fine in cygwin as a result.
+
+lpc21isp will also work under VirtualBox VM on a Windows host.
