@@ -83,3 +83,7 @@ The tool is easily compiled under win32 using Visual Studio or linux/BSD using g
 lpc21isp will work fine in cygwin as a result.
 
 lpc21isp will also work under VirtualBox VM on a Windows host.
+
+Lastly, it is available on Mac using brew...
+
+    brew install lpc21isp
