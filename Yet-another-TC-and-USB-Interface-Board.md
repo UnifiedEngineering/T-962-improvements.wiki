@@ -2,6 +2,10 @@
 
 ![PCB](http://www.sternwartezwickau.de/img/ext/DO56t1nX4AA1tRJ.jpg)
 
+# Gerber Files
+
+[Download](https://github.com/robbeh81/T-962-improvements/tree/master/Extension_Board)
+
 # Parts List (BOM) for the Extension Board:
 
 ## PCB/Housing
