@@ -1,5 +1,6 @@
 # Open TC and USB Extension Board
 
+![PCB](https://raw.githubusercontent.com/robbeh81/T-962-improvements/master/Extension_Board/pcb.png)
 ![PCB](http://www.sternwartezwickau.de/img/ext/DO56t1nX4AA1tRJ.jpg)
 
 # Gerber Files
