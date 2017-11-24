@@ -1,4 +1,5 @@
 # Open TC and USB Extension Board
+### MAX31850K TC Amplifier Board and FT232RL USB/UART Bridge /w Support for 2 external TCs
 
 ![PCB](https://raw.githubusercontent.com/robbeh81/T-962-improvements/master/Extension_Board/pcb.png)
 
