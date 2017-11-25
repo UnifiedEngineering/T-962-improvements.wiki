@@ -3,7 +3,7 @@
 
 ![PCB](https://raw.githubusercontent.com/robbeh81/T-962-improvements/master/Extension_Board/pcb.png)
 
-This board is designed to provide a starting point for anyone who wants to etch his/her own PCB. 
+This board is designed to provide a starting point for anyone who wants to etch his/her own PCB. Some vias might me obsolete if you obtain professionally made PCB.
 
 # Gerber Files
 
