@@ -30,6 +30,12 @@ ISP pinout from left to right if looking at the board so the ISP text can be rea
 
 For flashing -- you can enter bootloader mode manually, and not require nISP or nRESET to be wired up to any ISP or serial tool. To flash over the serial, all you really need is RX, TX, and GND (possibly a voltage reference, see below.)
 
+Important note to noobs like me:
+When you connect the USB flash tool and oven you need to do it this way 1:1 does not work
+TXD --> RXD
+RXD --> TXD
+GND --> GND
+
 ## Enter bootmode sequence manually
 1. Ground `n_ISP`
 2. Ground and release `n_RESET`
