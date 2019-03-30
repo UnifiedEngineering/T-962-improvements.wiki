@@ -32,9 +32,9 @@ For flashing -- you can enter bootloader mode manually, and not require nISP or 
 
 Important note to noobs like me:
 When you connect the USB flash tool and oven you need to do it this way 1:1 does not work
-TXD --> RXD
-RXD --> TXD
-GND --> GND
+1. `TXD` --> `RXD`
+2. `RXD` --> `TXD`
+3. `GND` --> `GND`
 
 ## Enter bootmode sequence manually
 1. Ground `n_ISP`
