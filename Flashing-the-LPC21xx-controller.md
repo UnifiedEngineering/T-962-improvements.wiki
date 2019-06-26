@@ -8,6 +8,9 @@ Settings to be able to communicate with the board:
 An older flash utility for Windows that is known to be working with the LPC2134/01:
 http://www.lpctools.com/downloads/LPC2000%20Flash%20ISP%20Utility%20v2.2.3.zip
 
+if you get an error saying that the dependency `mscomctl.ocx` is missingwhen trying to run it, install the `Microsoft Visual Basic 6.0 Common Controls`
+https://www.microsoft.com/en-us/download/details.aspx?id=10019
+
 To flash, you need only TTL serial - a USB->serial with the correct voltage level (3.3V) should do the trick; an actual ISP tool for NXP LPC 2000 will do fine, but many other cheaper options should work fine.
 
 Settings to be able to communicate with the board:
