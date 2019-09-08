@@ -1,3 +1,5 @@
+The latest hex file can be found here:
+https://github.com/UnifiedEngineering/T-962-improvements/releases
 
 Flash utility:
 http://www.flashmagictool.com
