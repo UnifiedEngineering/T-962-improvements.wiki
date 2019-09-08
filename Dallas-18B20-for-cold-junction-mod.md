@@ -16,6 +16,10 @@ So the cold-junction mod using the Dallas 18B20 goes as follows:
 - solder the sensor's VCC wire to the spot prepared in front of the ISP header
 - you are done!
 
-In the end everthing should look similar to this:
+In the end everything should look similar to this:
 
 ![_d8e6624](https://user-images.githubusercontent.com/8861480/33187768-765cbca4-d094-11e7-9eff-1d6f163cb1f6.jpg)
+
+
+Edit: 8-09-2019 by Giorgio
+I used a DALLAS DS18B20+PAR purchased from Mouser and it works in the 1-wire mode (pin 1 and 3 to GND).
