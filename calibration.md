@@ -7,7 +7,9 @@ there's 4 settings for calibration
 
 the formula in code is 
 
-    temp =  (  ((left * leftgain) + leftoffset)  +  ((right * rightgain) + rightoffset)  ) / 2
+    left  = (left  * leftgain)  + leftoffset
+    right = (right * rightgain) + rightoffset
+    act   = (left + right) / 2
 
 so in theory you should be able to calibrate the oven by running a profile, and dumping the values via serialport, while at the same time measuring with a known good temperature sensor taped to the pcb
 
