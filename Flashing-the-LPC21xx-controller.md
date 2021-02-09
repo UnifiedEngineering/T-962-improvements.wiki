@@ -22,7 +22,7 @@ Note that the XTAL frequency has to be entered for a successful connection to be
 
 Also the baudrates choices are fairly limited and depend on the chosen XTAL frequency. 57600 is the fastest one that will work with the 11059kHz setting. 
 
-Using **Flash Magic** I have had some problems getting the connection to work at 57600. I overcame this by setting the baud rate to 14400 which enabled the software to read the device signature and reflash the controller successfully. Interestingly at 9600 it doesn't work.
+Using **Flash Magic** I have had some problems getting the connection to work at 57600. I overcame this by setting the baud rate to 14400 which enabled the software to read the device signature and reflash the controller successfully. Interestingly at 9600 it doesn't work, but some people reported it working at that speed.
 
 ISP pinout from left to right if looking at the board so the ISP text can be read:
 ![ISP header](images/ispheader.jpg)
@@ -76,7 +76,7 @@ If you have a terminal mode (such as Flash Magic, or minicom on linux, or any se
 
 If you put in ? and nothing happens - you are either not in bootloader mode, or the wiring is not correct, or the baud rate is not being managed by the LPC. If you are getting some garbage back on the terminal, your baud rate could be icorrect, or wiring.
 
-(Verify that RX and TX are not swapped; you could get sensible garbage back, and still have RX swapped!)
+(Verify that RX and TX are not swapped; you could get sensible garbage back, and still have RX swapped!). Also, try changing the speed from 57600 to 14400 or 9600. This might do the trick.
 
 If your serial needs a voltage ref for the TTL serial, you may need to add a 3.3V line from the oven pcb (none is exposed in the header unfortunately. At least one person tried using nRESET and nISP as voltage reference since they are normally held to 3.3V during operation, but without luck; in that case, manually soldering a wire to the resistor to the immediate right of the ISP header on the pcb provided a useful 3.3V reference point.)
 
