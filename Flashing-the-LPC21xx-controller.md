@@ -100,7 +100,9 @@ Lastly, it is available on Mac using brew...
     brew install lpc21isp
 
 
-**Update:**  The FlashMagic utility has been updated since the above screenshots were made.  Here's screenshots of a later version of FlashMagic and what I used and  was able to successfully upload the hex file dated Feb 4, 2018 ( ~180KB ).
+## FlashMagic Update
+
+The FlashMagic utility has been updated since the above screenshots were made.  Here's screenshots of a later version of FlashMagic and what I used and  was able to successfully upload the hex file dated Feb 4, 2018 ( ~180KB ).
 
 
 ![FlashMagic1](https://user-images.githubusercontent.com/3272058/212522114-83901083-8802-489a-800f-5ede87a6cccc.JPG)
