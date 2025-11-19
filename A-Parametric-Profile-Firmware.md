@@ -55,7 +55,7 @@ Some screenshots
 
 
 
-  -- Firmware Release PP.11.18.25: HEX File:
+  -- Firmware Release PP.11.18.25: HEX File Download:
 
   [firmware_PP_11_18_25.zip](https://github.com/user-attachments/files/23616322/firmware_PP_11_18_25.zip)
 
