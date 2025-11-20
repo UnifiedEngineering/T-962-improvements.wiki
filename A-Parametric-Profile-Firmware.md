@@ -3,7 +3,7 @@
 
 Parametric Profiles.  Here's a different approach to modifying Reflow Profiles, by changing parameters in a systematic way.  Here's highlight of this firmware.
 
-- Easy way to fine tune profiles for variations due to ambient temperatures, SMD components sizes, PCB size changes, varying solder paste characteristics, less than optimum PID tuning, or other considerations.
+- Easy way to fine tune profiles for variations due to ambient temperatures, SMD components sizes, PCB size changes, varying solder paste characteristics, suboptimal PID tuning, or other considerations.
 
 Parametric Profile Features
 - Seven fully editable reflow profiles
