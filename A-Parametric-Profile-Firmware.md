@@ -17,10 +17,10 @@ When running a reflow profile...
 - History is maintained on display until user manually exits back to main menu or restarts another reflow run 
 - Reflow Phases are shown on display as a status message (preheat, soak, reflow, cooldown)
 - Countdown timers for phases and from total reflow runtime.
-- Improved PID Tuning, with interpolation between all data points over entire profile (both up and down slopes) 
+- Improved PID Tuning, using linear interpolation between all data points over entire profile
 - Some bug fixes included
 
-Some screenshots
+Some screenshots:
 
 Edits enabled for all selectable Reflow Profiles
 
