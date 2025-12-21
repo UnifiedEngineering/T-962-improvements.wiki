@@ -77,7 +77,6 @@ Firmware Installation Considerations
 
 - No affect on Setup values saved to EEPROM.  All oven setup settings are retained.
 - This firmware **does** overwrite any Custom 1 and Custom 2 temperature values stored in EEPROM.
-- Upon boot of this firmware, program checks for any previous installs, if not, this firmware writes default profile parameters to EEPROM.
 - Recommend, immediately after flashing firmware, turning off power switch, disconnect ISP ground wire and FTDI serial programmer, then do a power-on boot.
 
 Profile Support Info:
