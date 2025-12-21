@@ -49,18 +49,34 @@ Restore Defaults
 
 <img width="497" height="347" alt="Image" src="https://github.com/user-attachments/assets/930bb86c-e5e6-4ba7-9f91-17b982aeed79" />
 
-Reflow Run Completed cycling message on Status line
+Example Reflow Run
 
+<img width="443" height="296" alt="Image" src="https://github.com/user-attachments/assets/92406818-84db-4627-8867-be60c3a71c61" />
 
+<img width="426" height="292" alt="Image" src="https://github.com/user-attachments/assets/2f9654cf-3b4b-41d7-af4f-df8e0ba0ee73" />
 
-Firmware Release PP.12.20.25: HEX File Download:
+Reflow Run Completed, Cycling Message on Status line
+
+<img width="423" height="289" alt="Image" src="https://github.com/user-attachments/assets/62b2cdcb-04b1-44ab-8f04-e172c51c2349" />
+
+<img width="396" height="273" alt="Image" src="https://github.com/user-attachments/assets/f937fee8-a3be-4e81-bcf5-ee857398f798" />
+
+<img width="382" height="264" alt="Image" src="https://github.com/user-attachments/assets/60f79c0d-b763-408c-b775-c420e86241a7" />
+
+Example RAMP SPEED TEST
+
+<img width="382" height="258" alt="Image" src="https://github.com/user-attachments/assets/448e3858-a8a5-43d5-87b6-aaa16ef02769" />
+
+_____________________
+
+Download Firmware Release Version: PP.12.20.25: HEX File:
 
 [firmwarePP12_20_2025.zip](https://github.com/user-attachments/files/24275685/firmwarePP12_20_2025.zip)
 
 Firmware Installation Considerations
 
 - No affect on Setup values saved to EEPROM.  All oven setup settings are retained.
-- This firmware **does** overwrites any Custom 1 and Custom 2 temperature values stored in EEPROM with default parameters.
+- This firmware **does** overwrite any Custom 1 and Custom 2 temperature values stored in EEPROM.
 - Upon boot of this firmware, program checks for any previous installs, if not, this firmware writes default profile parameters to EEPROM.
 - Recommend, immediately after flashing firmware, turning off power switch, disconnect ISP ground wire and FTDI serial programmer, then do a power-on boot.
 
