@@ -23,22 +23,32 @@ When running a reflow profile...
 Some screenshots
 
 Edits enabled for all selectable Reflow Profiles
+
 <img width="657" height="441" alt="Image" src="https://github.com/user-attachments/assets/df073664-01a7-4e24-9c04-06e6d19e0969" />
 
 Profile Edit Options
+
 <img width="659" height="450" alt="Image" src="https://github.com/user-attachments/assets/e817acdf-fbc7-4ebc-8bf8-1c5db157246a" />
 
 Edit Parameters Scrolling Menu with scrollbar
+
 <img width="647" height="445" alt="Image" src="https://github.com/user-attachments/assets/7b6299e0-5779-4af8-ae3e-524677941fd7" />
+
 
 <img width="559" height="371" alt="Image" src="https://github.com/user-attachments/assets/22ffa4c5-5be8-480e-8e66-8421a0a0ec58" />
 
+
 <img width="551" height="369" alt="Image" src="https://github.com/user-attachments/assets/208988e1-f539-4032-8241-4f50d452c336" />
 
+
 Rename Profile Menu
+
 <img width="534" height="388" alt="Image" src="https://github.com/user-attachments/assets/84d3ab3d-6e99-4112-8473-2e16716605ed" />
+
 Restore Defaults
+
 <img width="497" height="347" alt="Image" src="https://github.com/user-attachments/assets/930bb86c-e5e6-4ba7-9f91-17b982aeed79" />
+
 Reflow Run Completed cycling message on Status line
 
 
