@@ -76,7 +76,7 @@ Download Firmware Release Version: PP.12.20.25: HEX File:
 Firmware Installation Considerations
 
 - No affect on Setup values saved to EEPROM.  All oven setup settings are retained.
-- This firmware **does** overwrite any Custom 1 and Custom 2 temperature values stored in EEPROM.
+- This firmware **does** overwrite any Custom 1 and Custom 2 temperature values previously stored in EEPROM.
 - Recommend, immediately after flashing firmware, turning off power switch, disconnect ISP ground wire and FTDI serial programmer, then do a power-on boot.
 
 Profile Support Info:
