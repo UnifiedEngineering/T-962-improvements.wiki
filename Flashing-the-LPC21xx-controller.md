@@ -27,6 +27,9 @@ Using **Flash Magic** I have had some problems getting the connection to work at
 ISP pinout from left to right if looking at the board so the ISP text can be read:
 ![ISP header](images/ispheader.jpg)
 
+[1 2 3 4 5] &emsp;  <-- Pin order  
+&emsp; ISP &emsp;  &emsp;  <-- Silkscreen
+
 1. `n_ISP` (connected to GPIO0.14, ground during reset to enter ISP mode)
 2. `n_RESET` (active low reset input)
 3. `TXD0` (UART0 output to host, LVTTL 3.3V)
