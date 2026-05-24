@@ -13,16 +13,16 @@ http://www.lpctools.com/downloads/LPC2000%20Flash%20ISP%20Utility%20v2.2.3.zip
 if you get an error saying that the dependency `mscomctl.ocx` is missing when trying to run it, install the `Microsoft Visual Basic 6.0 Common Controls`
 https://www.microsoft.com/en-us/download/details.aspx?id=10019
 
-To flash, you need only TTL serial - a USB->serial with the correct voltage level (3.3V) should do the trick; an actual ISP tool for NXP LPC 2000 will do fine, but many other cheaper options should work fine.
+To flash, you need only TTL serial - a USB->serial with the correct voltage level (3.3V) should do the trick; an actual ISP tool for NXP LPC 2000 will do fine, but any 3.3V USB FTDI Adapter Modules should work fine.
 
 Settings to be able to communicate with the board:
 ![LPC Flash Utility screenshot](images/lpcflash.png)
 
 Note that the XTAL frequency has to be entered for a successful connection to be made. I certainly hope that all ovens have been built with the same frequency XTAL (11.0592MHz which will be entered as 11059 (kHz) in the LPC Flash utility and 11.0592 (MHz) in Flash Magic).
 
-Also the baudrates choices are fairly limited and depend on the chosen XTAL frequency. 57600 is the fastest one that will work with the 11059kHz setting. 
+Also the baud rates choices are fairly limited and depend on the chosen XTAL frequency. 57600 is the fastest one that will work with the 11059kHz setting. 
 
-Using **Flash Magic** I have had some problems getting the connection to work at 57600. I overcame this by setting the baud rate to 14400 which enabled the software to read the device signature and reflash the controller successfully. Interestingly at 9600 it doesn't work, but some people reported it working at that speed.
+Using **Flash Magic** I have had some problems getting the connection to work at 57600. I overcame this by setting the baud rate to 14400 which enabled the software to read the device signature and re-flash the controller successfully. Interestingly at 9600 it doesn't work, but some people reported it working at that speed.
 
 ISP pinout from left to right if looking at the board so the ISP text can be read:
 ![ISP header](images/ispheader.jpg)
@@ -39,11 +39,11 @@ ISP pinout from left to right if looking at the board so the ISP text can be rea
 For flashing -- you can enter bootloader mode manually, and not require nISP or nRESET to be wired up to any ISP or serial tool. To flash over the serial, all you really need is RX, TX, and GND (possibly a voltage reference, see below.)
 
 Important note to noobs like me:
-When you connect the USB flash tool with oven controller, wiring TXD to TXD, and RXD to RXD does not work, you need to wire connections this way...  
+When you connect the USB flash tool (3.3V USB FTDI Adapter Module) with oven controller, wiring TXD0 to TXD, and RXD0 to RXD does not work, you need to wire connections this way...  
 
-a. `TXD` --> `RXD`  
+a. `TXD0` --> `RXD`  
 
-b. `RXD` --> `TXD`  
+b. `RXD0` --> `TXD`  
 
 c. `GND` --> `GND`  
 
