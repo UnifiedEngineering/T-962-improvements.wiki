@@ -4,7 +4,7 @@ Here's a low cost, easy to install, dual thermocouple interface. It is used to r
 
 <img width="759" height="630" alt="image" src="https://github.com/user-attachments/assets/001befee-b92a-40e6-b905-2fc4ed648e23" />
 
-Here's the interface board fully installed on the T0962 controller board.
+Here's the interface board fully installed on the T-962 controller board.
 
 <img width="754" height="827" alt="image" src="https://github.com/user-attachments/assets/65c5479e-4315-436b-97e6-8939854acb71" />
 
