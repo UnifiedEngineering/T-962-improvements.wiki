@@ -1,5 +1,5 @@
 
-<img width="677" height="423" alt="Image" src="https://github.com/user-attachments/assets/21e3b546-0d10-4b47-a4f3-70d71e5c766b" />
+<img width="608" height="392" alt="T962PP10a" src="https://github.com/user-attachments/assets/c47830f5-031a-4072-8e64-c0b7e4c2c7fe" />
 
 Parametric Profiles.  Here's a different approach to modifying Reflow Profiles, by changing parameters in a systematic way.  Here's highlight of this firmware.
 
@@ -68,14 +68,19 @@ Example RAMP SPEED TEST
 <img width="382" height="258" alt="Image" src="https://github.com/user-attachments/assets/448e3858-a8a5-43d5-87b6-aaa16ef02769" />
 
 _____________________
+Download Latest Firmware Release Version: PP.05.17.26: Hex File:
 
-Download Firmware Release Version: PP.12.20.25: HEX File:
+[firmwarePP05_17_2026.zip](https://github.com/user-attachments/files/28289616/firmwarePP05_17_2026.zip)
+
+Release notes:  This update provides for Setup/Calibration Menu support for an optional thermocouple interface boards. The interface board, when connected, replaces the built-in thermocouple interface normally provided by the T-162 Controller Board. Setup/Calibration Menu settings, for left and right thermocouple Gain and Offset values, now allow calibration of the thermocouples attached to the interface board, but only if the interface board and at least two thermocouples are detected by the firmware.
+
+Download Previous Firmware Release Version: PP.12.20.25: HEX File:
 
 [firmwarePP12_20_2025.zip](https://github.com/user-attachments/files/24275685/firmwarePP12_20_2025.zip)
 
 Firmware Installation Considerations
 
-- No affect on Setup values saved to EEPROM.  All oven setup settings are retained.
+- No affect on Setup raw values saved to EEPROM, however the scaling for TC gains and offsets were changed to improve precision, so values displayed will be slightly different. You should save those calibration settings for readjustment after flashing. All other oven setup settings are retained.
 - This firmware **does** overwrite any Custom 1 and Custom 2 temperature values previously stored in EEPROM.
 - Recommend, immediately after flashing firmware, turning off power switch, disconnect ISP ground wire and FTDI serial programmer, then do a power-on boot.
 
