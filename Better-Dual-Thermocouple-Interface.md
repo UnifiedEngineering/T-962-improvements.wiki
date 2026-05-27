@@ -2,8 +2,11 @@ Dual MAX31850K Thermocouple Interface Board
 
 Here's a low cost, easy to install, dual thermocouple interface. It is used to replace the poorly configured thermocouple interface on oven's controller board. This board uses two Analog Devices/MAXIM integrated circuits, part number: MMAX31850KATB+.  These chips provide more accurate oven temperatures and include Cold Junction compensation, so the T-962 Cold Junction Mod, using the Dallas 18B20 is not necessary.
 
-<img width="3024" height="4032" alt="DualMAX31850Ka" src="https://github.com/user-attachments/assets/0ecc5487-a712-456a-b3f8-5bcf6ac42f25" />
+<img width="3024" height="4032" alt="DualMAX31850Ka" src="https://github.com/user-attachments/assets/70fb8252-d24f-4b05-891d-d3623cf76bc8" />
+
+
 Here's the interface board fully installed on the T0962 controller board.
+
 <img width="3024" height="4032" alt="DualMAX31850Kf" src="https://github.com/user-attachments/assets/19113ea8-a411-44ab-a616-974f79a5e5ff" />
 
 
