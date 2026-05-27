@@ -2,11 +2,11 @@ Dual MAX31850K Thermocouple Interface Board
 
 Here's a low cost, easy to install, dual thermocouple interface. It is used to replace the poorly configured thermocouple interface on oven's controller board. This board uses two Analog Devices/MAXIM integrated circuits, part number: MMAX31850KATB+.  These chips provide more accurate oven temperatures and include Cold Junction compensation, so the T-962 Cold Junction Mod, using the Dallas 18B20 is not necessary.
 
-<img width="3024" height="4032" alt="DualMAX31850Ka" src="https://github.com/user-attachments/assets/0ecc5487-a712-456a-b3f8-5bcf6ac42f25" />
+<img width="759" height="630" alt="image" src="https://github.com/user-attachments/assets/001befee-b92a-40e6-b905-2fc4ed648e23" />
 
 Here's the interface board fully installed on the T0962 controller board.
 
-<img width="3024" height="4032" alt="DualMAX31850Kf" src="https://github.com/user-attachments/assets/19113ea8-a411-44ab-a616-974f79a5e5ff" />
+<img width="754" height="827" alt="image" src="https://github.com/user-attachments/assets/65c5479e-4315-436b-97e6-8939854acb71" />
 
 
 The Gerber and Stencil files are available for download below.  I purchased my board from OSH Park, in quantity of 3, shipped (USPS Ground Advantage) for a cost of $7.20 USD.
@@ -39,7 +39,7 @@ PCB Assembly Guidance -  Since I was transferring the chips from the thermocoupl
 
 Wiring the PigTail Connector to the T-962 Controller Board -  It is much easier to remove the Controller Board from the oven cabinet to install the wires. Color Paint Pens can make keeping track of what look-alike plugs goe where, especially later during reassembly. The process is quite easy if you use three unused through-hole pads identified in this annotated photo
 
-<img width="3024" height="4032" alt="DualMAX31850Kb1" src="https://github.com/user-attachments/assets/62aa655e-e36e-4d16-8068-40277fe7e8a5" />
+<img width="690" height="763" alt="image" src="https://github.com/user-attachments/assets/fa76c0fa-b8ee-44de-9db3-028105fc6f17" />
 
 You'll need to install an insulated jumper wire between the solder pad and the Unused thru-hole pad repurposed for the One Wire Data-In/Out lead.  Here's a closeup showing the one required jumper wire and PigTail leads soldered to the T-962 Controller Board.
 
