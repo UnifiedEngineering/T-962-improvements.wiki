@@ -72,7 +72,7 @@ Download Latest Firmware Release Version: PP.05.17.26: Hex File:
 
 [firmwarePP05_17_2026.zip](https://github.com/user-attachments/files/28289616/firmwarePP05_17_2026.zip)
 
-Release notes:  This update provides for Setup/Calibration Menu support for an optional thermocouple interface boards. The interface board, when connected, replaces the built-in thermocouple interface normally provided by the T-162 Controller Board. Setup/Calibration Menu settings, for left and right thermocouple Gain and Offset values, now allow calibration of the thermocouples attached to the interface board, but only if the interface board and at least two thermocouples are detected by the firmware.
+Release notes:  This update adds Setup/Calibration Menu support for an optional thermocouple interface boards. The interface board, when connected, replaces the built-in thermocouple interface normally provided by the T-162 Controller Board. Setup/Calibration Menu settings, for left and right thermocouple Gain and Offset values, now allow calibration of the thermocouples attached to the interface board, but only if the interface board and at least two thermocouples are detected by the firmware. See Wiki article "Better Dual Thermocouple Interface" for specific source code changes. No other source code changes were made.
 
 Download Previous Firmware Release Version: PP.12.20.25: HEX File:
 
