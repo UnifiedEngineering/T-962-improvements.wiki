@@ -49,7 +49,7 @@ Transfer the Thermocouple wires with the crimped ferrule ends from the controlle
 
 <img width="1055" height="576" alt="image" src="https://github.com/user-attachments/assets/87ade166-d818-4698-b022-2987a91e9e2d" />
 
-As for the T-962 firmware supporting this interface - Yes, it currently supports this board, however the Setup/Calibration menu settings are not supported with out further modification. The temperatures will be very close +-2C, which is pretty good for melting solder; but calibration can greatly improve the accuracy.  So, here are the changes that need to be done to allow the Setup/Calibration Menu values to be utilized with the TC interface board.  
+As for the T-962 firmware supporting this interface - Yes, it currently supports this board, however the Setup/Calibration menu settings are not supported with out further modification. The temperatures will be very close +/- 2C, which is pretty good for melting solder; but calibration can greatly improve the accuracy. I updated the Parametric Profiles firmware (found here in this Wiki; "A Firmware For Parametric Profiles"), but if your using other versions of the firmware, here are the changes that are needed to allow the Setup/Calibration Menu calibration values for Gain and Offset, to be utilized with this TC interface board. 
 
 In file Sensor.c, find these source code lines
 
@@ -59,4 +59,8 @@ and make the following changes on lines commented with // ********  anotations, 
 
 <img width="751" height="368" alt="image" src="https://github.com/user-attachments/assets/53deccbd-3095-4633-9f2f-8ffb64ad9cea" />
 
-That is all. 
+That is all for the source code changes.
+
+Oven Thermocouple Calibration -  I have not yet done the calibration on my oven.  I got started on a new project, but plan to do that soon.  Here's my thinking on calibration.  You can try measuring the temperatures inside the oven while using oven in Manual Bake Mode, where the the cold junction, Left and Right TC temperatures are displayed.  This can be done, however inside the over temperatures are vary quite so much, you might need to use your phone's camera to capture exact moments for recording data of oven temperature and calibrated reference temperature.  It is also easier to start taking data at the highest temperature setting, as temperature will stabilize much faster there, then lower the temperature setting in a few steps, taking data for lower temperatures.
+
+Instead, for calibrating the interface module, I plan to use two proxy thermocouples and a distilled water bath (distilled iced & distilled water for 0.00C, and rapid boiling distilled water for 100.0C). I will disconnect both oven thermocouples and connect the proxy thermocouples, routing them outside the oven cabinet. I will use the Manual Bake Mode setting which will display both proxy thermocouple temperatures.  I plan to update this article soon with the details.
