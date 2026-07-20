@@ -1,6 +1,6 @@
 Dual MAX31850K Thermocouple Interface Board
 
-Here's a low cost, easy to install, dual thermocouple interface. It is used to replace a poorly designed thermocouple interface on oven's controller board. This custom interface uses two Analog Devices/MAXIM integrated circuits, part number: MAX31850KATB+.  These IC's provide more accurate temperatures and include Cold Junction compensation. The T-962 Cold Junction Mod, using the Dallas 18B20, is not necessary after implementing this interface.
+Here's a low cost, easy to install, dual thermocouple interface. It is used to replace the existing thermocouple interface on oven's controller board. This custom interface uses two Analog Devices/MAXIM integrated circuits, part number: MAX31850KATB+.  These IC's provide more accurate temperatures and include Cold Junction compensation. The T-962 Cold Junction Mod, using the Dallas 18B20, is not necessary after implementing this interface.
 
 <img width="759" height="630" alt="image" src="https://github.com/user-attachments/assets/001befee-b92a-40e6-b905-2fc4ed648e23" />
 
@@ -49,7 +49,7 @@ Transfer the Thermocouple wires with the crimped ferrule ends from the controlle
 
 <img width="1055" height="576" alt="image" src="https://github.com/user-attachments/assets/87ade166-d818-4698-b022-2987a91e9e2d" />
 
-As for the T-962 firmware supporting this interface - Yes, it currently supports this board, however the Setup/Calibration menu settings are not supported with out further modification. The temperatures will be very close +/- 2C, which is pretty good for melting solder; but calibration can greatly improve the accuracy. I updated the Parametric Profiles firmware (found here in this Wiki; "A Firmware For Parametric Profiles"), but if your using other versions of the firmware, here are the changes that are needed to allow the Setup/Calibration Menu calibration values for Gain and Offset, to be utilized with this TC interface board. 
+As for the T-962 firmware supporting this interface - Yes, it currently supports this board, however the Setup/Calibration menu settings are not supported without further modification. The temperatures will be very close +/- 2C, which is pretty good for melting solder; but calibration can greatly improve the accuracy. I updated the Parametric Profiles firmware (found here in this Wiki; "A Firmware For Parametric Profiles"), but if your using other versions of the firmware, here are the changes that are needed to allow the Setup/Calibration Menu calibration values for Gain and Offset, to be utilized with this TC interface board. 
 
 In file Sensor.c, find these source code lines
 
